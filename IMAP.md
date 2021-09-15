@@ -154,13 +154,13 @@ Kourrier.imap(/*...*/) { folder(/*...*/) { search {
     +sizeIsSmallerThan(0) // search with smaller size
     +sizeBetween(0..10) // search with size between range
 
-    +flags(kourrierFlags, true) // search with `KourrierFlags`. Boolean is is true if the search contains flags, false for exclusion.
+    +flags(KourrierFlags(...), true) // search with `KourrierFlags`. Boolean is is true if the search contains flags, false for exclusion.
 
     +modifiedSince(0L) // search with modification sequence (Long value)
     +older(0) // search messages older than the given time (in seconds)
     +younger(0) // search messages younger than the given time (in seconds)
 
-    +(from("A") and to("B") // search with two predicates that have to be true
+    +(from("A") and to("B")) // search with two predicates that have to be true
     +(from("A") or to("B")) // search with two predicates with at least one true
 }}}
 ```
@@ -168,7 +168,7 @@ Kourrier.imap(/*...*/) { folder(/*...*/) { search {
 Note that the `flags` term receives a built `KourrierFlags`. You can build a set of flags with the constructor that receives a vararg `KourrierFlag`, which is an enum value that can be `Answered`, `Deleted`, `Draft`, `Flagged`, `Recent`, `Seen`, or `User`.
 
 You can inverse any search term by replacing the unary plus (`+`) with an exclamation point (`!`).
-For example `!from("john.doe@mail.com")` will search all mails **EXCEPT** those from `john.doe@mail.com`.
+For example `!from("john.doe@mail.com")` will search all messages **EXCEPT** those from `john.doe@mail.com`.
 
 ## Messages
 
