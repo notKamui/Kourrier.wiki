@@ -106,7 +106,7 @@ Kourrier.imap(/*...*/) { folder(/*...*/) { sortedBy {
 
 The sort terms are enum values of `KourrierSortTerm` (thus you can static import them for readability).
 
-These all order in the natural/increasing direction (alphnumerical order / natural date order), **however**, you can reverse
+These all order in the natural/increasing direction (alphanumerical order / natural date order), **however**, you can reverse
 the direction of the order by replacing the unary plus (`+`) by an exclamation point (`!`). 
 For example, `!Size` adds a sort term by **decreasing** size (instead of increasing).
 
