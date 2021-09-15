@@ -37,7 +37,7 @@ Kourrier.imap(
 ) {}
 ```
 
-### Opening an IMAP folder
+## Opening an IMAP folder
 
 Now that you're connected, you can open folders an manipulate them using a neat DSL (Domain Specific Language). 
 
