@@ -2,5 +2,4 @@
 
 ## Sections:
 - [IMAP](https://github.com/notKamui/Kourrier/wiki/IMAP)
-- [SMTP](#) (WIP)
-- [Listener](#) (WIP)
+- [SMTP](https://github.com/notKamui/Kourrier/wiki/SMTP)
