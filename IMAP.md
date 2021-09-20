@@ -61,7 +61,8 @@ session {
     inbox = folder(
         name = "INBOX", 
         mode = KourrierFolderMode.ReadOnly, // KourrierFolderMode.ReadWrite,
-        // listener = null
+        // listener = null,
+        // keepAlive = false
     ) {
         /* do something inside the folder */
     }
@@ -80,6 +81,9 @@ Several things to notice here:
   ```
   Note that if you try to close a folder that is already closed, or open a folder that is already open,
   you'll hit a `KourrierFolderStateException`.
+- `keepAlive` is an optional `Boolean` that indicates if one wants this folder to be kept alive forever until closed explicitly (defaults to false).
+  - Being kept alive implies that it will be listened to, therefore, if you don't give any listener, there's little to no point for it to be kept alive.
+  - Note that if the store/session is closed during that time, you *might* hit a `KevalSessionStateException` ; the session cannot be closed implicitly by the server.
 
 ## Inside a folder
 
