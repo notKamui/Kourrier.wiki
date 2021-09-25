@@ -1,4 +1,4 @@
-## Connect to an IMAP server
+## Connecting to an IMAP server
 
 Providing you have the correct credentials, you can connect to a given IMAP mail server with the following function:
 
