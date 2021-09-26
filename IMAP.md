@@ -19,6 +19,9 @@ Do note that `debugMode`, `enableSSL` and `properties` are optional:
 - `enableSSL` defaults to true, and serves to enable a Secure Socket Layer connection to the session.
 - `properties` is a `Properties` object containing the properties to be used to obtain a `Session` instance.
 
+An incorrect hostname will lead to a `KourrierConnectException`. 
+Incorrect credentials will lead to a `KourrierAuthenticationException`.
+
 The function itself returns an opened session. You will need to close it manually when you're done with it.
 When it's closed, you can reopen it manually:
 
