@@ -90,7 +90,7 @@ Several things to notice here:
 
 ## Inside a folder
 
-While inside a folder, you have access to a DSL and several properties of of said folder:
+While inside a folder, you have access to a DSL and several properties of said folder:
 
 ```kt
 session { 
