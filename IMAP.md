@@ -1,6 +1,6 @@
 ## Connecting to an IMAP server
 
-Providing you have the correct credentials, you can connect to a given IMAP mail server with the following function:
+Provided you have the correct credentials, you can connect to a given IMAP mail server with the following function:
 
 ```kt
 val session = Kourrier.imap(
